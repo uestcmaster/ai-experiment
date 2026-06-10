@@ -1,0 +1,10 @@
+﻿数据集,分类算法,参数设置,训练集分类准确率,测试集分类准确率
+cat-breeds,Fisher,"solver=svd, shrinkage=None, n_components=2",0.9107142857142857,0.5476190476190477
+cat-breeds,Fisher,"solver=lsqr, shrinkage=auto",0.9940476190476191,0.5714285714285714
+cat-breeds,Fisher,"solver=eigen, shrinkage=auto",0.9940476190476191,0.5714285714285714
+cat-breeds,SVM,"C=10, kernel=rbf, gamma=scale, decision_function_shape=ovo",1.0,0.6904761904761905
+cat-breeds,SVM,"C=1, kernel=linear, gamma=scale, decision_function_shape=ovr",1.0,0.6428571428571429
+cat-breeds,SVM,"C=50, kernel=rbf, gamma=auto, decision_function_shape=ovr",1.0,0.6904761904761905
+cat-breeds,Adaboost,"max_depth=1, n_estimators=50, learning_rate=0.5",0.8214285714285714,0.6428571428571429
+cat-breeds,Adaboost,"max_depth=2, n_estimators=100, learning_rate=0.3",1.0,0.7380952380952381
+cat-breeds,Adaboost,"max_depth=3, n_estimators=150, learning_rate=0.2",1.0,0.6904761904761905

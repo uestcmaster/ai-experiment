@@ -1,0 +1,10 @@
+﻿数据集,分类算法,参数设置,训练集分类准确率,测试集分类准确率
+NPHA,Fisher,"solver=svd, shrinkage=None, n_components=1",0.7250437828371279,0.7062937062937062
+NPHA,Fisher,"solver=lsqr, shrinkage=auto",0.7250437828371279,0.6923076923076923
+NPHA,Fisher,"solver=eigen, shrinkage=auto",0.7250437828371279,0.6923076923076923
+NPHA,SVM,"C=10, kernel=rbf, gamma=scale",0.8704028021015762,0.6223776223776224
+NPHA,SVM,"C=1, kernel=linear, gamma=scale",0.7057793345008757,0.6923076923076923
+NPHA,SVM,"C=50, kernel=rbf, gamma=auto",0.9264448336252189,0.6013986013986014
+NPHA,Adaboost,"max_depth=1, n_estimators=50, learning_rate=0.5",0.7215411558669002,0.7132867132867133
+NPHA,Adaboost,"max_depth=2, n_estimators=100, learning_rate=0.3",0.7215411558669002,0.7202797202797203
+NPHA,Adaboost,"max_depth=3, n_estimators=150, learning_rate=0.2",0.7250437828371279,0.7132867132867133
